@@ -1,0 +1,16 @@
+[project]
+name = "longmem-agent"
+version = "0.1.0"
+description = "支持主动推送与长期记忆的多渠道Agent系统"
+requires-python = ">=3.12"
+
+[tool.black]
+line-length = 88
+target-version = ["py314"]
+include = '\.pyi?$'
+
+[dependency-groups]
+dev = [
+    "rich>=15.0.0",
+]
+
